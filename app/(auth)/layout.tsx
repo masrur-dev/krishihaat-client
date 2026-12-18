@@ -34,9 +34,8 @@ export default function AuthLayout({
         </div>
 
         <footer className="text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} KrishiHaat.
-          All rights reserved.
-        </footer>
+  © 2026 KrishiHaat. All rights reserved.
+</footer>
       </section>
     </main>
   );
